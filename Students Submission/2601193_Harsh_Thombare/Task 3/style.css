@@ -72,3 +72,59 @@ body {
     font-size: 18px;
     font-weight: bold;
 }
+
+/* Hero section: Displays the main travel banner with a background image */
+.hero {
+    height: 456px;
+    background-image: url("../../../Task 3/Assets/07.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 5.5%;
+}
+
+/* Places the main introduction on the left side of the banner */
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 27px;
+}
+
+/* Arranges both action buttons horizontally */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 16px 30px;
+    border-radius: 15px;
+}
+
+/* Styles the Explore Packages button */
+.explore-btn {
+    background: linear-gradient(135deg, #7040e3, #6030d0);
+}
+
+/* Styles the Contact Us button */
+.contact-btn {
+    border: 2px solid white;
+    background-color: transparent;
+}
