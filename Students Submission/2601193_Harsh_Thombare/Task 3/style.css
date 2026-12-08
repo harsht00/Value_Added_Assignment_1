@@ -128,3 +128,71 @@ body {
     border: 2px solid white;
     background-color: transparent;
 }
+
+/* Search section: Positions the travel search bar over the hero banner */
+.search-section {
+    position: relative;
+    margin-top: -55px;
+    padding: 0 8%;
+}
+
+/* Creates the white search bar with its travel details */
+.search-bar {
+    min-height: 108px;
+    background-color: white;
+    border-radius: 22px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 18px 25px;
+}
+
+/* Aligns each search option with its icon */
+.search-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 20px;
+    border-right: 1px solid #dddded;
+}
+
+.search-item img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.search-item h3 {
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.search-item p {
+    font-size: 17px;
+    color: #62627d;
+}
+
+/* Styles the search button and aligns its icon with the text */
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #7040e3, #6030d0);
+    color: white;
+    text-decoration: none;
+    padding: 16px 27px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 20px;
+    white-space: nowrap;
+}
+
+.search-btn img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
