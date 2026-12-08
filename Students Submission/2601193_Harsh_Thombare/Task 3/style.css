@@ -33,6 +33,7 @@ body {
     width: 48px;
     height: 48px;
     object-fit: contain;
+    transform: rotate(45deg);
 }
 
 .logo h2 {
@@ -238,10 +239,23 @@ body {
     border-radius: 20px;
 }
 
-.destination-card img {
+.destination-card > img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+/* Displays the location icon beside the destination name */
+.destination-location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.destination-location img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
 }
 
 /* Places destination names and prices over the bottom of each image */
