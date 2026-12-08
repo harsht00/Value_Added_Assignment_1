@@ -1,0 +1,74 @@
+/* Removes default browser spacing and maintains consistent element sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Sets the common font and background colour of the website */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #15152f;
+}
+
+/* Navigation bar: Aligns the logo, menu links and booking button horizontally */
+.navbar {
+    height: 90px;
+    padding: 0 5.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+/* Places the website logo and name next to each other */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 27px;
+    color: #15152f;
+}
+
+/* Arranges all navigation links in a horizontal row */
+.navbar nav ul {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    list-style: none;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #505067;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 12px 0;
+}
+
+/* Highlights the Home link to show the current page */
+.navbar nav ul li a.active {
+    color: #6635d5;
+    border-bottom: 4px solid #6635d5;
+}
+
+/* Styles the booking button */
+.book-btn {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #7040e3, #6030d0);
+    padding: 15px 28px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+}
